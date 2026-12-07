@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+
+# PyInstaller build artifacts (keep only the DMG in dist/)
+build/
+dist/*
+!dist/Back to 2017.dmg
